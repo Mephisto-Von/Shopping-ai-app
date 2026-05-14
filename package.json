@@ -1,0 +1,18 @@
+{
+  "name": "shopping-ai-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI Shopping Assistant - PWA + Backend",
+  "scripts": {
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "backend:api": "cd backend/api && uvicorn src.main:app --reload --port 8080",
+    "backend:ml": "cd backend/ml && uvicorn src.main:app --reload --port 8001",
+    "dev": "concurrently \"npm run backend:api\" \"npm run frontend:dev\"",
+    "db:migrate": "cd backend/migrations && python migrate.py",
+    "lint": "cd frontend && npx tsc --noEmit && npx eslint src/"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

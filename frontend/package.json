@@ -1,0 +1,49 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "ShopAI - Your Intelligent Shopping Assistant",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "tauri:build:win": "tauri build --target x86_64-pc-windows-msvc",
+    "tauri:build:linux": "tauri build --target x86_64-unknown-linux-gnu",
+    "cap:sync": "cap sync",
+    "cap:add:android": "cap add android",
+    "cap:open:android": "cap open android",
+    "cap:build:android": "cap build android",
+    "cap:sync:android": "cap sync android",
+    "package:prepare": "npm run build",
+    "package:android": "npm run build && cap sync android && cap build android",
+    "package:linux": "npm run build && tauri build --bundles deb,appimage",
+    "package:win": "npm run build && tauri build --bundles nsis",
+    "package:all": "npm run build && tauri build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@preact/preset-vite": "^2.10.5",
+    "@preact/signals": "^2.9.0",
+    "@tailwindcss/vite": "^4.3.0",
+    "i18next": "^26.1.0",
+    "preact": "^10.29.1",
+    "react-i18next": "^17.0.7",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.12",
+    "wouter": "^3.9.0",
+    "zustand": "^5.0.13"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.3.3",
+    "@capacitor/cli": "^8.3.3",
+    "@capacitor/core": "^8.3.3",
+    "@tauri-apps/cli": "^2.11.1"
+  }
+}

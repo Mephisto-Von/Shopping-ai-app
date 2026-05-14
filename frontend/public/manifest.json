@@ -1,0 +1,36 @@
+{
+  "name": "ShopAI - Smart Shopping Assistant",
+  "short_name": "ShopAI",
+  "description": "AI-powered shopping assistant with budget management, location-based discovery, and smart recommendations",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "dir": "auto",
+  "lang": "en",
+  "categories": ["shopping", "finance", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-96.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "/icons/icon-128.png", "sizes": "128x128", "type": "image/png" },
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/home.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Home Screen"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    { "name": "Search Products", "short_name": "Search", "url": "/search" },
+    { "name": "My Budget", "short_name": "Budget", "url": "/budget" },
+    { "name": "Shopping Cart", "short_name": "Cart", "url": "/cart" },
+    { "name": "AI Assistant", "short_name": "Chat", "url": "/chat" }
+  ]
+}
